@@ -1,0 +1,11 @@
+    * {
+      margin: 0;
+      font-family: Roboto;
+    }
+    body {
+      padding-bottom: 300px;
+      padding-top: 90px;
+      padding-left: 100px;
+      padding-right: 24px;
+      background-color: rgb(247, 247, 247);
+    }
